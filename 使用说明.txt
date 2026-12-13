@@ -1,0 +1,3 @@
+百炼申请地址：https://bailian.console.aliyun.com/cn-beijing/settings/api-key
+代理IP 自行解决：
+解压压缩包后运行：run_windows.bat首次运行比较慢耐心等待，在启动环境。
